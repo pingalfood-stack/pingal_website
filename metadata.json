@@ -1,0 +1,6 @@
+{
+  "name": "PINGAL — Premium Nut Butters",
+  "description": "Discover PINGAL's collection of peanut, almond, cashew, pistachio and walnut butters. Explore our products and get in touch with us.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
